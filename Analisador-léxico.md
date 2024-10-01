@@ -1,5 +1,5 @@
-Main.java  
-faz isso  
+# Main.java  
+É o que executa o código principal, quem lê a expressão e transforma em tokens.
 ```java
 
 //Main.java
@@ -18,8 +18,8 @@ public class Main{
 	}
 }
 ```
-Lexer.java  
-Faz isso  
+# Lexer.java  
+O Analisador léxico.
 ```java
 //Lexer.java
 import java.text.CharacterIterator;
@@ -75,8 +75,8 @@ public class Lexer{
 
 }
 ```
-AFD.java  
-Faz isso  
+# AFD.java  
+Avança para o próximo caractere.  
 ```java
 //AFD.java
 import java.text.CharacterIterator;
@@ -113,8 +113,8 @@ public class Token{
 
 }
 ```
-MathOperator.java  
-Faz isso  
+# MathOperator.java  
+Responsável pela analise dos operadores matemáticos. 
 ```java
 //MathOperator.java
 import java.text.CharacterIterator;
@@ -152,8 +152,8 @@ public class MathOperator extends AFD {
 	}
 }
 ```
-Number.java  
-Faz isso  
+# Number.java  
+Responsável pela analise dos números inteiros e floats.  
 ```java
 //Number.java
 import java.text.CharacterIterator;
@@ -215,8 +215,8 @@ public class Number extends AFD {
 	}
 }
 ```
-Letter.java
-Faz isso
+# Letter.java
+Responsável pelas letras e pelas palavras reservadas(string também?).
 ```java
 //Letter.java
 import java.text.CharacterIterator;
