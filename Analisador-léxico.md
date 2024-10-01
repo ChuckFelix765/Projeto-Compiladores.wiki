@@ -85,8 +85,8 @@ public abstract class AFD {
 	public abstract Token evaluate(CharacterIterator code);
 }
 ```
-Token.java  
-Faz isso  
+# Token.java  
+Define como o Token vai ser mostrado  
 ```java
 //Token.java
 public class Token{
