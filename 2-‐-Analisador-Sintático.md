@@ -50,13 +50,6 @@ public class MainParser{
         tokens.add(new TokenP("EOF","$"));
         Parser parser = new Parser(tokens);
         parser.main();
-        //List<Token> tokens = null;
-		/*String data = "4.0 + 2";
-		Lexer lexer = new Lexer(data);
-		tokens = lexer.getTokens();
-		for(Token token : tokens) {
-			System.out.println(token);
-		}*/
 	}
 }
 ```
@@ -164,13 +157,6 @@ public class MainParser2{
         tokens.add(new TokenP("EOF","$"));
         Parser2 parser = new Parser2(tokens);
         parser.main();
-        //List<Token> tokens = null;
-		/*String data = "4.0 + 2";
-		Lexer lexer = new Lexer(data);
-		tokens = lexer.getTokens();
-		for(Token token : tokens) {
-			System.out.println(token);
-		}*/
 	}
 }
 ```
