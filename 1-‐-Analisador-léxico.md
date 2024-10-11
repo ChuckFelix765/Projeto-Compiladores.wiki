@@ -157,6 +157,9 @@ public class MathOperator extends AFD {
 			case ')':
 				code.next();
 				return new Token("FPAR",")");
+			case '=':
+				code.next();
+				return new Token("IGL","=");
 
 		default:
 			return null;
