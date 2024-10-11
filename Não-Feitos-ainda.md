@@ -1,1 +1,0 @@
-Comentário, String(texto), 
