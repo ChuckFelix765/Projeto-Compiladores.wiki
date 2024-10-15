@@ -14,15 +14,19 @@ public class Main{
 			File arq = new File("teste.txt");
 			Scanner ler = new Scanner(arq);
 			List<Token> tokens = null;
+			String data = ler.nextLine();
 			while (ler.hasNextLine()) {
-				String data = ler.nextLine();
-				Lexer lexer = new Lexer(data);
-				tokens = lexer.getTokens();
-				for(Token token : tokens){
-					System.out.println(token);
-				}
+				data += ler.nextLine();
+				data += '\n';
 			}
 			ler.close();
+			Lexer lexer = new Lexer(data);
+			tokens = lexer.getTokens();
+			for(Token token : tokens){
+				System.out.println(token);
+			}
+			Parser parser = new Parser(tokens);
+        	parser.main();
 		}catch(FileNotFoundException e){
 			System.out.println("Arquivo nao encontrado");
       		e.printStackTrace();
